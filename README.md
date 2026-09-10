@@ -1,9 +1,9 @@
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Stevens Sifuentes😁</h1>
+<h1 align="center">Hola <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, soy Stevens Sifuentes</h1>
 
 <hr />
 
 <p align="justify">
-Bachelor of Science in Systems Engineering from UNMSM, with more than 3 years of experience as a Full Stack Programmer Analyst, participating in projects in the field of electronic payment methods and banking in the private sector, as well as in management projects in the public sector.
+Bachiller en Ingeniería de Sistemas por la Universidad Nacional Mayor de San Marcos, con más de 3 años de experiencia como Analista Programador Full Stack para los sectores público y privado, participando en todo el ciclo de vida de aplicaciones web utilizando Java/Spring Boot, C#/.NET y MERN. Orientado a escribir código limpio y mantenible, con capacidad de adaptarme rápido a nuevas tecnologías y equipos de trabajo.
 </p>
 
 <hr />
@@ -15,8 +15,9 @@ Bachelor of Science in Systems Engineering from UNMSM, with more than 3 years of
     <img src="https://img.icons8.com/color/48/000000/css3.png" />
     <img src="https://img.icons8.com/color/48/000000/javascript.png" />
     <img src="https://img.icons8.com/color/48/000000/bootstrap.png" />
-    <img src="https://img.icons8.com/color/48/000000/react-native.png" />
-    <img src="https://img.icons8.com/?size=48&id=71257&format=png&color=000000" />
+    <img src="https://img.icons8.com/color/40/000000/react-native.png" />
+    <img src="https://img.icons8.com/color/48/000000/typescript.png" />
+    
 </p>
 
 - ### Backend Development
@@ -24,7 +25,7 @@ Bachelor of Science in Systems Engineering from UNMSM, with more than 3 years of
     <img src="https://img.icons8.com/color/48/000000/nodejs.png" />
     <img src="https://img.icons8.com/?size=48&id=13679&format=png&color=000000" />
     <img src="https://img.icons8.com/?size=48&id=90519&format=png&color=000000" />
-    <img src="https://img.icons8.com/?size=48&id=55205&format=png&color=000000" />
+    <img src="https://img.icons8.com/?size=48&id=55205&format=png&color=4F09C8" />
     <img src="https://img.icons8.com/?size=48&id=1BC75jFEBED6&format=png&color=000000" />
 </p>
 
@@ -32,14 +33,16 @@ Bachelor of Science in Systems Engineering from UNMSM, with more than 3 years of
 <p>
     <img src="https://img.icons8.com/?size=48&id=laYYF3dV0Iew&format=png&color=000000" />
     <img src="https://img.icons8.com/?size=48&id=39913&format=png&color=000000" />
-    <img src="https://img.icons8.com/color/48/000000/mysql-logo.png" />
+   <!-- <img src="https://img.icons8.com/color/48/000000/mysql-logo.png" /> -->
     <img src="https://img.icons8.com/color/48/000000/mongodb.png" />
 </p>
 
 - ### Tools
 <p>
-    <img src="https://code.visualstudio.com/assets/branding/app-icon.png" style="width:48px; height:48px" />
+    <img src="https://img.icons8.com/fluency/48/visual-studio-code-2019.png" alt="visual-studio-code-2019"/>
+    <img src="https://img.icons8.com/fluency/48/visual-studio.png" alt="visual-studio"/>
     <img src="https://img.icons8.com/color/48/000000/git.png"/>
+    <img src="https://img.icons8.com/glyph-neue/48/github.png" alt="github"/>
     <img src="https://img.icons8.com/color/48/000000/firebase.png"/>
     <img src="https://img.icons8.com/color/48/000000/figma.png" />
 </p>
