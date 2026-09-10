@@ -3,7 +3,7 @@
 <hr />
 
 <p align="justify">
-Bachiller en Ingeniería de Sistemas por la Universidad Nacional Mayor de San Marcos, con más de 3 años de experiencia como Analista Programador Full Stack para los sectores público y privado, participando en todo el ciclo de vida de aplicaciones web utilizando Java/Spring Boot, C#/.NET y MERN. Orientado a escribir código limpio y mantenible, con capacidad de adaptarme rápido a nuevas tecnologías y equipos de trabajo.
+Bachiller en Ingeniería de Sistemas por la Universidad Nacional Mayor de San Marcos, con más de 3 años de experiencia como Analista Programador Full Stack, participando en todo el ciclo de vida del desarrollo de aplicaciones web utilizando Java/Spring Boot, C#/.NET y MERN para los sectores público y privado. Orientado a escribir código limpio y mantenible, con capacidad de adaptarme rápido a nuevas tecnologías y equipos de trabajo.
 </p>
 
 <hr />
